@@ -25,8 +25,15 @@ GameplayPortfolio/
 
 | ADR | 제목 | 상태 |
 |---|---|---|
-| [0001](docs/decisions/0001-project-composition.md) | 포트폴리오 프로젝트 구성 | 승인 (세부 미정, AI 활용 원칙은 0002로 대체) |
+| [0001](docs/decisions/0001-project-composition.md) | 포트폴리오 프로젝트 구성 | 승인 (AI 활용 원칙은 0002로, 테스트 기기와 미정 사항 1~4는 0003으로) |
 | [0002](docs/decisions/0002-ai-led-development.md) | 프로젝트 1은 AI 주도로 구현하고, 뜯어볼 수 있는 구조를 강제한다 | 승인 |
+| [0003](docs/decisions/0003-project1-product-direction.md) | 프로젝트 1의 제품 방향: 3인칭 아레나 액션, 멀티 구조와 싱글 공개, 60fps 모바일 예산 | 승인 |
+
+## 설계 문서
+
+| 문서 | 내용 |
+|---|---|
+| [project1-goals.md](docs/design/project1-goals.md) | 프로젝트 1의 목표, 범위, 모바일 예산, 일정, 완료 기준 |
 
 ## AI 활용 방식
 
